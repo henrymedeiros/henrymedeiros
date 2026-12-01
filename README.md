@@ -36,5 +36,5 @@ Hi, I'm Henry, a full-stack developer from Natal, Brazil. I focus on the front e
 
 ## // Contact
 
-<a href="https://www.linkedin.com/in/henry-medeiros"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://portfolio-henrymedeiros-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/henry-medeiros"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
+<a href="https://portfolio-henrymedeiros-projects.vercel.app/"><img src="portfolio.svg" width="48" alt="Portfolio" /></a>
