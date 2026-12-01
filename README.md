@@ -1,14 +1,14 @@
-<img align="right" width="300" alt="The Great Wave off Kanagawa" src="https://i.imgur.com/ccifEY0.png"/>
+<img width="100%" alt="The Great Wave off Kanagawa, by Hokusai" src="banner.jpg" />
 
-## About me
+## // About me
 
 Hi, I'm Henry, a full-stack developer from Natal, Brazil. I focus on the front end with **React**, **Next.js** and **TypeScript**, backed by three years of **Python** on the server.
 
 - Building web apps end to end, from the interface to the database
 - Specialist in **web automation** and **RPA**: large-scale scraping and bots that run unattended
-- Bachelor's degree in **software engineering**
+- Pursuing a bachelor's degree in **software engineering**
 
-## Stack
+## // Stack
 
 **Front end**<br/>
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,sass" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Sass" />
@@ -22,8 +22,6 @@ Hi, I'm Henry, a full-stack developer from Natal, Brazil. I focus on the front e
 **Exploring**<br/>
 <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker" alt="Node.js, PostgreSQL, Docker" />
 
-<br clear="right"/>
-
 <!-- Uncomment and fill in when the projects have public links
 ## // Building
 
@@ -34,7 +32,7 @@ Hi, I'm Henry, a full-stack developer from Natal, Brazil. I focus on the front e
 `React` `TypeScript` · [live demo](https://...)
 -->
 
-## Contact
+## // Contact
 
 <a href="https://www.linkedin.com/in/henry-medeiros"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
 <a href="https://portfolio-henrymedeiros-projects.vercel.app/"><img src="portfolio.svg" width="48" alt="Portfolio" /></a>
