@@ -6,7 +6,7 @@ Hi, I'm Henry, a full-stack developer from Natal, Brazil. I focus on the front e
 
 - Building web apps end to end, from the interface to the database
 - Specialist in **web automation** and **RPA**: large-scale scraping and bots that run unattended
-- Pursuing a bachelor's degree in **software engineering**
+- Bachelor's degree in **software engineering**
 
 ## // Stack
 
