@@ -1,46 +1,40 @@
-<p align = center ><!-- Optional banner goes here--> </p>
+<img align="right" width="300" alt="The Great Wave off Kanagawa" src="https://i.imgur.com/ccifEY0.png"/>
 
-<div>
+## // About me
 
-<img align="right" width="375" alt="wallpaper" src="https://i.imgur.com/ccifEY0.png"/>
+Hi, I'm Henry, a full-stack developer from Natal, Brazil. I focus on the front end with **React**, **Next.js** and **TypeScript**, backed by three years of **Python** on the server.
 
-<h2> // About me </h2>
+- Building web apps end to end, from the interface to the database
+- Specialist in **web automation** and **RPA**: large-scale scraping and bots that run unattended
+- Pursuing a bachelor's degree in **software engineering**
 
-- 👨‍💻 Currently working as a **full-stack developer**
-- 🎓 Pursuing my bachelors degree in  **software engineering**
-- ⚙️ Specialist in **Web Automation** and **RPA (Robotic process automation)**
+## // Stack
 
-  
-<h2>  // Skills  </h2>
-  
-- <h3> programming & markup languages </h3>
-  
-  <img src = "https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt = "html" />
-  <img src = "https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt = "css" />
-  <img src = "https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" alt = "sass" />
-  <img src = "https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt = "js" />
-  <img src = "https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt = "python" />
-  
-  - <h4> currently learning </h4>
-    <img src = "https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt = "ts" />
-    
-  
-- <h3>  frameworks & libraries </h3>
-  <img src = "https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt = "react" />
-  <img src = "https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt = "bootstrap5" />
-  <img src = "https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt = "tailwind" />
-  
-- <h3> tools </h3>
-    <img src = "https://img.shields.io/badge/figma-7434a4?style=for-the-badge&logo=figma&logoColor=white" alt = "figma" />
-    <img src = "https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt = "git" />
-  <img src = "https://img.shields.io/badge/adobe%20photoshop-001E36.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=" alt = "photoshop" />
-  <img src = "https://img.shields.io/badge/adobe%20illustrator-3c240c.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=f8a829" alt = "illustrator" />
-  
-  - <h4> currently learning </h4>
-  
-    <img src = "https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt = "mongodb" /> 
-    
+**Front end**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,sass" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Sass" />
 
-<!---
+**Back end**<br/>
+<img src="https://skillicons.dev/icons?i=python,flask,mongodb" alt="Python, Flask, MongoDB" />
 
---->
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,figma" alt="Git, Figma" />
+
+**Exploring**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,docker" alt="Node.js, PostgreSQL, Docker" />
+
+<br clear="right"/>
+
+<!-- Uncomment and fill in when the projects have public links
+## // Building
+
+**[project-name](https://github.com/henrymedeiros/repo)** · One sentence on the problem it solves.
+`Next.js` `TypeScript` `Postgres` · [live demo](https://...)
+
+**[project-name](https://github.com/henrymedeiros/repo)** · One sentence on the problem it solves.
+`React` `TypeScript` · [live demo](https://...)
+-->
+
+## // Contact
+
+<a href="https://www.linkedin.com/in/henry-medeiros"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://portfolio-henrymedeiros-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
