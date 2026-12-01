@@ -1,4 +1,4 @@
-<img width="100%" alt="The Great Wave off Kanagawa, by Hokusai" src="banner.jpg" />
+<img width="100%" alt="Henry Medeiros, full-stack developer, over The Great Wave off Kanagawa by Hokusai" src="banner.png" />
 
 ## About me
 
